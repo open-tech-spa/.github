@@ -17,7 +17,7 @@ Empoderamos a las empresas con integración y automatización:
 
 ¿Listo para transformar tu negocio? Visita nuestro sitio web para conocer más sobre nuestros servicios e historias de éxito.
 
-[**→ Visita www.open-tech.cl**](https://www.open-tech.cl)
+[**→ Visita open-tech.cl**](https://open-tech.cl)
 
 ---
 <div align="center">
